@@ -1,4 +1,4 @@
-#include "drivers/vga/vga.h"
+#include "vga.h"
 #include <stdint.h>
 
 static volatile uint16_t *const vga = (volatile uint16_t *)(uintptr_t)VGA_ADDRESS;
