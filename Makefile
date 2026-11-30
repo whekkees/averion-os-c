@@ -20,7 +20,8 @@ C_SOURCES = \
 	kernel/arch/i386/io.c \
 	kernel/arch/i386/pagging.c \
 	kernel/arch/i386/idt.c \
-	kernel/arch/i386/isr.c
+	kernel/arch/i386/isr.c \
+	kernel/arch/i386/vga.c \
 
 ASM_SOURCES = boot/boot.s
 
