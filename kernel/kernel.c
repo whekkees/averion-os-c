@@ -21,7 +21,7 @@ void kernel_main(uint32_t magic, uint32_t mbi_addr)
     pagging_init();
 
     pagging_start();
-    // Пока не включаем paging.
+    
     kernel_halt();
 }
 
