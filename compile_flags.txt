@@ -1,5 +1,0 @@
--Iinclude
--std=gnu11
--ffreestanding
--Wall
--Wextra

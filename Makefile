@@ -8,7 +8,7 @@ BUILD = build
 
 CFLAGS = -m32 -std=gnu11 -ffreestanding -fno-stack-protector \
          -fno-pic -fno-pie -mno-mmx -mno-sse -mno-sse2 \
-         -msoft-float -Wall -Wextra -Iinclude
+         -msoft-float -Wall -Wextra -Iinclude -Ilibc/include
 
 LDFLAGS = -m elf_i386 -T linker.ld -nostdlib \
           -z max-page-size=0x1000
