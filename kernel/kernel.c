@@ -1,4 +1,5 @@
 #include <stdint.h>
+#include "/drivers/vga/vga.h"
 #include "panic.h"
 #include "pagging.h"
 #include "gdt.h"
@@ -23,6 +24,9 @@ void kernel_main(uint32_t magic, uint32_t mbi_addr)
     pagging_start();
     
     kernel_halt();
+
+    vga_clear(0x07);
+    vga_set_cursor_enabled(1);
 }
 
 void kernel_halt(void)
